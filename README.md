@@ -57,3 +57,4 @@ In conclusion, NALI UTM 2026 was a good learning experience. It allowed us to ex
 | Activity | Poster Exploration and Participant Interviews |
 | Video Duration | 28 minutes 19 seconds |
 | Duration (Format) | 28:19 |
+|Link for the video:https://drive.google.com/file/d/10tKsRDqxxviA5ijs4WFkBBnJ5M9SOm8v/view?usp=drivesdk|
